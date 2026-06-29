@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windowsill</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="room">
+    <section class="windowsill" aria-label="Your windowsill plant">
+      <div class="window">
+        <div class="sky"></div>
+        <div class="pane pane-tl"></div>
+        <div class="pane pane-tr"></div>
+        <div class="pane pane-bl"></div>
+        <div class="pane pane-br"></div>
+      </div>
+
+      <div class="plant-stage">
+        <svg id="plant" class="plant" viewBox="0 0 200 220" role="img"
+             aria-label="A potted plant on a windowsill"></svg>
+        <span id="mood" class="mood" aria-hidden="true">◡</span>
+      </div>
+      <div class="sill"></div>
+    </section>
+
+    <section class="panel">
+      <h1>Windowsill</h1>
+      <p id="stage-name" class="stage-name">Seed</p>
+      <p id="message" class="message">A tiny seed, waiting in the soil.</p>
+
+      <div class="meter" aria-label="Plant health">
+        <div class="meter-label">Health</div>
+        <div class="meter-track"><div id="health-bar" class="meter-fill"></div></div>
+        <div id="health-value" class="meter-value">100%</div>
+      </div>
+
+      <dl class="stats">
+        <div><dt>Age</dt><dd id="age">just now</dd></div>
+        <div><dt>Growth</dt><dd id="growth">0.0</dd></div>
+        <div><dt>Last watered</dt><dd id="watered">just now</dd></div>
+      </dl>
+
+      <button id="water" class="water-btn" type="button">💧 Water</button>
+      <p id="water-hint" class="water-hint"></p>
+
+      <button id="reset" class="reset-btn" type="button">Start over</button>
+    </section>
+  </main>
+
+  <script src="garden.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
